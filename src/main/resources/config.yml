@@ -1,0 +1,60 @@
+# TudyTpa Yapılandırması (MiniMessage formatı desteklenir)
+
+storage:
+  type: sqlite
+  file: "data/tudytpa.db"
+
+request:
+  timeout-seconds: 60
+
+teleport:
+  warmup-seconds: 3
+  cancel-on-move: true
+  bypass-permission: "tudytpa.bypass.warmup"
+
+dialog:
+  confirm-tpa-title: "<aqua>Işınlanma İsteği</aqua>"
+  confirm-tpa-body: "<gray><white><target></white> oyuncusuna ışınlanma isteği göndermeyi onaylıyor musun?</gray>"
+  confirm-tpahere-title: "<aqua>Yanına Çağırma İsteği</aqua>"
+  confirm-tpahere-body: "<gray><white><target></white> oyuncusunu yanına çağırmayı onaylıyor musun?</gray>"
+  yes-button: "<green>Evet</green>"
+  no-button: "<red>Hayır</red>"
+  incoming-tpa-title: "<aqua>Gelen Işınlanma İsteği</aqua>"
+  incoming-tpa-body: "<gray><white><sender></white> sana ışınlanmak istiyor! Kabul ediyor musun?</gray>"
+  incoming-tpahere-title: "<aqua>Yanına Çağırma İsteği</aqua>"
+  incoming-tpahere-body: "<gray><white><sender></white> seni yanına çağırmak istiyor! Kabul ediyor musun?</gray>"
+  accept-button: "<green>Kabul Et</green>"
+  deny-button: "<red>Reddet</red>"
+
+sounds:
+  enabled: true
+  request-sent:
+    sound: "ENTITY_EXPERIENCE_ORB_PICKUP"
+    volume: 0.7
+    pitch: 1.2
+  request-received:
+    sound: "BLOCK_NOTE_BLOCK_PLING"
+    volume: 0.8
+    pitch: 1.4
+  teleport-tick:
+    sound: "BLOCK_NOTE_BLOCK_HAT"
+    volume: 0.7
+    pitch: 1.2
+  teleport-success:
+    sound: "ENTITY_ENDERMAN_TELEPORT"
+    volume: 0.8
+    pitch: 1.1
+  teleport-cancel:
+    sound: "ENTITY_VILLAGER_NO"
+    volume: 0.8
+    pitch: 0.9
+  error:
+    sound: "ENTITY_VILLAGER_NO"
+    volume: 0.8
+    pitch: 1.0
+
+# Otomatik Güncelleme (GitHub Releases)
+auto-update: false
+update-checker:
+  enabled: true
+  github-repo: "TudyProjects/TudyTpa"

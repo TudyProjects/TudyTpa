@@ -1,0 +1,49 @@
+name: TudyTpa
+version: '${version}'
+main: com.tudysmp.tudytpa.TudyTpaPlugin
+api-version: '26.4.1'
+description: Paper Dialog onaylı ışınlanma isteği (TPA) eklentisi.
+authors:
+  - tudy314
+commands:
+  tpa:
+    description: Bir oyuncuya ışınlanma isteği gönderir.
+    usage: /tpa <oyuncu>
+  tpahere:
+    description: Bir oyuncuyu yanına çağırma isteği gönderir.
+    usage: /tpahere <oyuncu>
+  tphere:
+    description: Yetkililer için oyuncuyu anında yanına çeker.
+    usage: /tphere <oyuncu>
+  tpaccept:
+    description: Gelen ışınlanma isteğini kabul eder.
+    aliases: [tpyes]
+    usage: /tpaccept [oyuncu]
+  tpdeny:
+    description: Gelen ışınlanma isteğini reddeder.
+    usage: /tpdeny [oyuncu]
+  tpcancel:
+    description: Gönderdiğin bekleyen ışınlanma isteğini iptal eder.
+    usage: /tpcancel [oyuncu]
+  tptoggle:
+    description: Işınlanma isteklerini almayı açar veya kapatır.
+    usage: /tptoggle
+  tpauto:
+    description: Gelen ışınlanma isteklerini otomatik kabul etmeyi açar veya kapatır.
+    usage: /tpauto
+  tudytpa:
+    description: TudyTpa yönetim komutu.
+    usage: /tudytpa reload
+permissions:
+  tudytpa.admin:
+    description: TudyTpa reload yetkisi.
+    default: op
+  tudytpa.bypass.warmup:
+    description: Işınlanma bekleme süresini atlar.
+    default: op
+  tudytpa.bypass.toggle:
+    description: TPA kapatmış oyunculara istek gönderebilir.
+    default: op
+  tudytpa.tphere:
+    description: /tphere ile oyuncuyu anında yanına çekme yetkisi.
+    default: op

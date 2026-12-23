@@ -1,0 +1,136 @@
+# TudyTpa Mesaj Yapılandırması
+# type: CHAT | ACTIONBAR | TITLE
+
+messages:
+  only-players:
+    type: CHAT
+    text: "<gray>Bu komut sadece oyuncular tarafından kullanılabilir.</gray>"
+
+  no-permission:
+    type: CHAT
+    text: "<gray>Bu komutu kullanmak için yetkin yok.</gray>"
+
+  usage-tpa:
+    type: CHAT
+    text: "<gray>Kullanım: <white>/tpa <oyuncu></white></gray>"
+
+  usage-tpahere:
+    type: CHAT
+    text: "<gray>Kullanım: <white>/tpahere <oyuncu></white></gray>"
+
+  usage-tphere:
+    type: CHAT
+    text: "<gray>Kullanım: <white>/tphere <oyuncu></white></gray>"
+
+  player-not-found:
+    type: ACTIONBAR
+    text: "<white><target></white> <gray>adlı oyuncu çevrimiçi değil.</gray>"
+
+  cannot-tpa-self:
+    type: ACTIONBAR
+    text: "<gray>Kendine ışınlanma isteği gönderemezsin.</gray>"
+
+  target-tpa-disabled:
+    type: ACTIONBAR
+    text: "<white><target></white> <gray>ışınlanma isteklerini kapatmış.</gray>"
+
+  request-already-sent:
+    type: ACTIONBAR
+    text: "<white><target></white> <gray>oyuncusuna zaten bekleyen bir isteğin var.</gray>"
+
+  request-sent:
+    type: ACTIONBAR
+    text: "<white><target></white> <gray>oyuncusuna ışınlanma isteği gönderildi.</gray>"
+
+  request-received-tpa:
+    type: CHAT
+    text: "<white><sender></white> <gray>sana ışınlanmak istiyor.</gray>"
+
+  request-received-tpahere:
+    type: CHAT
+    text: "<white><sender></white> <gray>seni yanına çağırmak istiyor.</gray>"
+
+  button-accept:
+    type: CHAT
+    text: "<green>[Kabul Et]</green>"
+
+  button-deny:
+    type: CHAT
+    text: "<red>[Reddet]</red>"
+
+  no-pending-request:
+    type: ACTIONBAR
+    text: "<gray>Bekleyen bir ışınlanma isteği bulunamadı.</gray>"
+
+  no-outgoing-request:
+    type: ACTIONBAR
+    text: "<gray>İptal edilecek bekleyen bir isteğin yok.</gray>"
+
+  request-cancelled-sender:
+    type: ACTIONBAR
+    text: "<gray>Işınlanma isteğin iptal edildi.</gray>"
+
+  request-cancelled-target:
+    type: CHAT
+    text: "<white><sender></white> <gray>ışınlanma isteğini iptal etti.</gray>"
+
+  request-denied-self:
+    type: ACTIONBAR
+    text: "<white><sender></white> <gray>oyuncusunun isteği reddedildi.</gray>"
+
+  request-denied-other:
+    type: CHAT
+    text: "<white><target></white> <gray>ışınlanma isteğini reddetti.</gray>"
+
+  request-expired-sender:
+    type: CHAT
+    text: "<white><target></white> <gray>oyuncusuna gönderdiğin ışınlanma isteği zaman aşımına uğradı.</gray>"
+
+  request-expired-target:
+    type: CHAT
+    text: "<white><sender></white> <gray>oyuncusunun ışınlanma isteği zaman aşımına uğradı.</gray>"
+
+  request-accepted-self:
+    type: ACTIONBAR
+    text: "<white><sender></white> <gray>oyuncusunun isteği kabul edildi.</gray>"
+
+  request-accepted-other:
+    type: ACTIONBAR
+    text: "<white><target></white> <gray>ışınlanma isteğini kabul etti.</gray>"
+
+  teleport-warmup:
+    type: ACTIONBAR
+    text: "<gray>Işınlanılıyor... <aqua><seconds> sn</aqua> (Hareket etme)</gray>"
+
+  teleport-cancelled:
+    type: TITLE
+    text: "<white>Işınlanma iptal edildi</white>"
+    subtitle: "<gray>Hareket ettiğin için işlem iptal oldu.</gray>"
+
+  teleport-success:
+    type: ACTIONBAR
+    text: "<white><target></white> <gray>yanına ışınlandın.</gray>"
+
+  tphere-success:
+    type: ACTIONBAR
+    text: "<white><target></white> <gray>yanına çekildi.</gray>"
+
+  tptoggle-enabled:
+    type: ACTIONBAR
+    text: "<gray>Işınlanma istekleri <aqua>açıldı</aqua>.</gray>"
+
+  tptoggle-disabled:
+    type: ACTIONBAR
+    text: "<gray>Işınlanma istekleri <white>kapatıldı</white>.</gray>"
+
+  tpauto-enabled:
+    type: ACTIONBAR
+    text: "<gray>Otomatik TPA kabul etme <aqua>açıldı</aqua>.</gray>"
+
+  tpauto-disabled:
+    type: ACTIONBAR
+    text: "<gray>Otomatik TPA kabul etme <white>kapatıldı</white>.</gray>"
+
+  reloaded:
+    type: CHAT
+    text: "<gray>TudyTpa yapılandırması ve mesajları yenilendi.</gray>"
