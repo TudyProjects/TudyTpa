@@ -4,6 +4,7 @@ on:
   push:
     tags:
       - 'v*'
+      - '[0-9]*'
 
 permissions:
   contents: write
@@ -40,5 +41,9 @@ jobs:
         env:
           MODRINTH_TOKEN: ${{ secrets.MODRINTH_TOKEN }}
         run: |
+          if grep -q "modrinthEnabled=false" gradle.properties; then
+            echo "Modrinth publishing skipped (modrinthEnabled=false)."
+            exit 0
+          fi
           VERSION="${GITHUB_REF_NAME#v}"
           ./gradlew modrinth -PpluginVersion="${VERSION}" --no-daemon
