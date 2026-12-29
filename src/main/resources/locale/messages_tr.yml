@@ -134,3 +134,17 @@ messages:
   reloaded:
     type: CHAT
     text: "<gray>TudyTpa yapılandırması ve mesajları yenilendi.</gray>"
+
+dialog:
+  confirm-tpa-title: "<aqua>ɪşɪɴʟᴀɴᴍᴀ ɪꜱᴛᴇğɪ</aqua>"
+  confirm-tpa-body: "<gray><white><target></white> oyuncusuna ışınlanma isteği göndermeyi onaylıyor musun?</gray>"
+  confirm-tpahere-title: "<aqua>ʏᴀɴɪɴᴀ çᴀğɪʀᴍᴀ ɪꜱᴛᴇğɪ</aqua>"
+  confirm-tpahere-body: "<gray><white><target></white> oyuncusunu yanına çağırmak istediğine emin misin?</gray>"
+  incoming-tpa-title: "<aqua>ɢᴇʟᴇɴ ɪşɪɴʟᴀɴᴍᴀ ɪꜱᴛᴇğɪ</aqua>"
+  incoming-tpa-body: "<gray><white><sender></white> sana ışınlanmak istiyor! Kabul ediyor musun?</gray>"
+  incoming-tpahere-title: "<aqua>ɢᴇʟᴇɴ ɪşɪɴʟᴀɴᴍᴀ ɪꜱᴛᴇğɪ</aqua>"
+  incoming-tpahere-body: "<gray><white><sender></white> seni yanına çağırıyor! Kabul ediyor musun?</gray>"
+  yes-button: "<green>Evet</green>"
+  no-button: "<red>Hayır</red>"
+  accept-button: "<green>Kabul Et</green>"
+  deny-button: "<red>Reddet</red>"

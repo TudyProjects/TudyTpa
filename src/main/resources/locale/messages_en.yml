@@ -1,0 +1,150 @@
+# TudyTpa Messages (English)
+# type: CHAT | ACTIONBAR | TITLE
+
+messages:
+  only-players:
+    type: CHAT
+    text: "<gray>This command can only be used by players.</gray>"
+
+  no-permission:
+    type: CHAT
+    text: "<gray>You do not have permission to use this command.</gray>"
+
+  usage-tpa:
+    type: CHAT
+    text: "<gray>Usage: <white>/tpa <player></white></gray>"
+
+  usage-tpahere:
+    type: CHAT
+    text: "<gray>Usage: <white>/tpahere <player></white></gray>"
+
+  usage-tphere:
+    type: CHAT
+    text: "<gray>Usage: <white>/tphere <player></white></gray>"
+
+  player-not-found:
+    type: ACTIONBAR
+    text: "<white><target></white> <gray>is not online.</gray>"
+
+  cannot-tpa-self:
+    type: ACTIONBAR
+    text: "<gray>You cannot send a teleport request to yourself.</gray>"
+
+  target-tpa-disabled:
+    type: ACTIONBAR
+    text: "<white><target></white> <gray>has teleport requests disabled.</gray>"
+
+  request-already-sent:
+    type: ACTIONBAR
+    text: "<gray>You already have a pending request to <white><target></white>.</gray>"
+
+  request-sent:
+    type: ACTIONBAR
+    text: "<gray>Teleport request sent to <white><target></white>.</gray>"
+
+  request-received-tpa:
+    type: CHAT
+    text: "<white><sender></white> <gray>wants to teleport to you.</gray>"
+
+  request-received-tpahere:
+    type: CHAT
+    text: "<white><sender></white> <gray>wants you to teleport to them.</gray>"
+
+  button-accept:
+    type: CHAT
+    text: "<green>[Accept]</green>"
+
+  button-deny:
+    type: CHAT
+    text: "<red>[Deny]</red>"
+
+  no-pending-request:
+    type: ACTIONBAR
+    text: "<gray>No pending teleport request found.</gray>"
+
+  no-outgoing-request:
+    type: ACTIONBAR
+    text: "<gray>You have no outgoing teleport request to cancel.</gray>"
+
+  request-cancelled-sender:
+    type: ACTIONBAR
+    text: "<gray>Teleport request cancelled.</gray>"
+
+  request-cancelled-target:
+    type: CHAT
+    text: "<white><sender></white> <gray>cancelled their teleport request.</gray>"
+
+  request-denied-self:
+    type: ACTIONBAR
+    text: "<gray>Denied teleport request from <white><sender></white>.</gray>"
+
+  request-denied-other:
+    type: CHAT
+    text: "<white><target></white> <gray>denied your teleport request.</gray>"
+
+  request-expired-sender:
+    type: CHAT
+    text: "<gray>Your teleport request to <white><target></white> expired.</gray>"
+
+  request-expired-target:
+    type: CHAT
+    text: "<gray>Teleport request from <white><sender></white> expired.</gray>"
+
+  request-accepted-self:
+    type: ACTIONBAR
+    text: "<gray>Accepted teleport request from <white><sender></white>.</gray>"
+
+  request-accepted-other:
+    type: ACTIONBAR
+    text: "<white><target></white> <gray>accepted your teleport request.</gray>"
+
+  teleport-warmup:
+    type: ACTIONBAR
+    text: "<gray>Teleporting in <aqua><seconds>s</aqua> (Do not move)</gray>"
+
+  teleport-cancelled:
+    type: TITLE
+    text: "<white>Teleport cancelled</white>"
+    subtitle: "<gray>Cancelled because you moved.</gray>"
+
+  teleport-success:
+    type: ACTIONBAR
+    text: "<gray>Teleported to <white><target></white>.</gray>"
+
+  tphere-success:
+    type: ACTIONBAR
+    text: "<gray>Teleported <white><target></white> to you.</gray>"
+
+  tptoggle-enabled:
+    type: ACTIONBAR
+    text: "<gray>Teleport requests <aqua>enabled</aqua>.</gray>"
+
+  tptoggle-disabled:
+    type: ACTIONBAR
+    text: "<gray>Teleport requests <white>disabled</white>.</gray>"
+
+  tpauto-enabled:
+    type: ACTIONBAR
+    text: "<gray>Auto-accept TPA <aqua>enabled</aqua>.</gray>"
+
+  tpauto-disabled:
+    type: ACTIONBAR
+    text: "<gray>Auto-accept TPA <white>disabled</white>.</gray>"
+
+  reloaded:
+    type: CHAT
+    text: "<gray>TudyTpa configuration and messages reloaded.</gray>"
+
+dialog:
+  confirm-tpa-title: "<aqua>ᴛᴇʟᴇᴘᴏʀᴛ ʀᴇǫᴜᴇꜱᴛ</aqua>"
+  confirm-tpa-body: "<gray>Send a teleport request to <white><target></white>?</gray>"
+  confirm-tpahere-title: "<aqua>ᴛᴇʟᴇᴘᴏʀᴛ ʜᴇʀᴇ ʀᴇǫᴜᴇꜱᴛ</aqua>"
+  confirm-tpahere-body: "<gray>Ask <white><target></white> to teleport to you?</gray>"
+  incoming-tpa-title: "<aqua>ɪɴᴄᴏᴍɪɴɢ ᴛᴇʟᴇᴘᴏʀᴛ ʀᴇǫᴜᴇꜱᴛ</aqua>"
+  incoming-tpa-body: "<gray><white><sender></white> wants to teleport to you. Accept?</gray>"
+  incoming-tpahere-title: "<aqua>ɪɴᴄᴏᴍɪɴɢ ᴛᴇʟᴇᴘᴏʀᴛ ʀᴇǫᴜᴇꜱᴛ</aqua>"
+  incoming-tpahere-body: "<gray><white><sender></white> wants you to teleport to them. Accept?</gray>"
+  yes-button: "<green>Yes</green>"
+  no-button: "<red>No</red>"
+  accept-button: "<green>Accept</green>"
+  deny-button: "<red>Deny</red>"

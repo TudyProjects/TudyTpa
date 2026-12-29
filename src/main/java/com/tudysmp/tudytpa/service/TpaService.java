@@ -127,6 +127,13 @@ public final class TpaService {
         if (sender.hasPermission("tudytpa.bypass.toggle")) {
             return true;
         }
+        if (isBlockedBy(target.getUniqueId(), sender.getUniqueId())) {
+            sender.sendActionBar(messageService.parse(
+                    "<gray><white>" + target.getName() + "</white> oyuncusuna ışınlanma isteği gönderemezsin.</gray>"
+            ));
+            soundService.play(sender, "error");
+            return false;
+        }
         StorageProvider.TpaMode mode = getTpaMode(target.getUniqueId());
         if (mode == StorageProvider.TpaMode.OFF) {
             messageService.send(sender, "target-tpa-disabled", Placeholder.unparsed("target", target.getName()));
@@ -141,6 +148,20 @@ public final class TpaService {
             return false;
         }
         return true;
+    }
+
+    private boolean isBlockedBy(UUID blocker, UUID blocked) {
+        org.bukkit.plugin.Plugin blockPlugin = Bukkit.getPluginManager().getPlugin("TudyBlock");
+        if (blockPlugin == null || !blockPlugin.isEnabled()) {
+            return false;
+        }
+        try {
+            java.lang.reflect.Method m = blockPlugin.getClass().getMethod("isBlocked", UUID.class, UUID.class);
+            Object res = m.invoke(blockPlugin, blocker, blocked);
+            return Boolean.TRUE.equals(res);
+        } catch (ReflectiveOperationException ignored) {
+            return false;
+        }
     }
 
     private boolean areFriends(UUID a, UUID b) {
@@ -171,15 +192,15 @@ public final class TpaService {
         String bodyPath = type == RequestType.TPA ? "dialog.confirm-tpa-body" : "dialog.confirm-tpahere-body";
 
         Component title = messageService.parse(
-                plugin.getConfig().getString(titlePath, "<aqua>Işınlanma İsteği</aqua>"),
+                messageService.getString(titlePath, "<aqua>ᴛᴇʟᴇᴘᴏʀᴛ ʀᴇǫᴜᴇꜱᴛ</aqua>"),
                 Placeholder.unparsed("target", target.getName())
         );
         Component body = messageService.parse(
-                plugin.getConfig().getString(bodyPath, "<gray><white><target></white> oyuncusuna ışınlanma isteği göndermeyi onaylıyor musun?</gray>"),
+                messageService.getString(bodyPath, "<gray>Send a teleport request to <white><target></white>?</gray>"),
                 Placeholder.unparsed("target", target.getName())
         );
-        Component yesLabel = messageService.parse(plugin.getConfig().getString("dialog.yes-button", "<green>Evet</green>"));
-        Component noLabel = messageService.parse(plugin.getConfig().getString("dialog.no-button", "<red>Hayır</red>"));
+        Component yesLabel = messageService.parse(messageService.getString("dialog.yes-button", "<green>Yes</green>"));
+        Component noLabel = messageService.parse(messageService.getString("dialog.no-button", "<red>No</red>"));
 
         ItemStack skull = new ItemStack(Material.PLAYER_HEAD);
         SkullMeta meta = (SkullMeta) skull.getItemMeta();
@@ -312,15 +333,15 @@ public final class TpaService {
         String bodyPath = type == RequestType.TPA ? "dialog.incoming-tpa-body" : "dialog.incoming-tpahere-body";
 
         Component title = messageService.parse(
-                plugin.getConfig().getString(titlePath, "<aqua>Gelen Işınlanma İsteği</aqua>"),
+                messageService.getString(titlePath, "<aqua>ɪɴᴄᴏᴍɪɴɢ ᴛᴇʟᴇᴘᴏʀᴛ ʀᴇǫᴜᴇꜱᴛ</aqua>"),
                 Placeholder.unparsed("sender", sender.getName())
         );
         Component body = messageService.parse(
-                plugin.getConfig().getString(bodyPath, "<gray><white><sender></white> sana ışınlanmak istiyor! Kabul ediyor musun?</gray>"),
+                messageService.getString(bodyPath, "<gray><white><sender></white> wants to teleport to you. Accept?</gray>"),
                 Placeholder.unparsed("sender", sender.getName())
         );
-        Component acceptLabel = messageService.parse(plugin.getConfig().getString("dialog.accept-button", "<green>Kabul Et</green>"));
-        Component denyLabel = messageService.parse(plugin.getConfig().getString("dialog.deny-button", "<red>Reddet</red>"));
+        Component acceptLabel = messageService.parse(messageService.getString("dialog.accept-button", "<green>Accept</green>"));
+        Component denyLabel = messageService.parse(messageService.getString("dialog.deny-button", "<red>Deny</red>"));
 
         ItemStack skull = new ItemStack(Material.PLAYER_HEAD);
         SkullMeta meta = (SkullMeta) skull.getItemMeta();
